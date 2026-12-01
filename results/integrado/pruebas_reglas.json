@@ -1,0 +1,30 @@
+{
+  "normal": {
+    "n": 100,
+    "tolerancia_pct": 10,
+    "presupuesto_kib": 256,
+    "estado": "dijkstra",
+    "explicacion": "Se recomienda Dijkstra, que garantiza el óptimo, porque la peor brecha medida de la voraz supera la tolerancia. n=100. Voraz con atajos: 0.0145 ms, pico 2.98 KiB, brecha mediana 22.7% y máxima 100.0% en 21 instancias. Dijkstra: 0.0203 ms, pico 2.30 KiB, brecha 0%. Tolerancia 10%, memoria disponible 256.00 KiB."
+  },
+  "limite_tamano": {
+    "n": 2000,
+    "tolerancia_pct": 100,
+    "presupuesto_kib": 256,
+    "estado": "dijkstra",
+    "explicacion": "Se recomienda Dijkstra, que garantiza el óptimo, porque la peor brecha medida de la voraz supera la tolerancia. n=2000. Voraz con atajos: 1.5710 ms, pico 72.27 KiB, brecha mediana 34.9% y máxima 421.5% en 21 instancias. Dijkstra: 1.2094 ms, pico 45.63 KiB, brecha 0%. Tolerancia 100%, memoria disponible 256.00 KiB."
+  },
+  "limite_memoria": {
+    "n": 2000,
+    "tolerancia_pct": 100,
+    "presupuesto_kib": 16,
+    "estado": "fuera_de_presupuesto",
+    "explicacion": "Ninguna estrategia medida cumple las condiciones con la memoria disponible. n=2000. Voraz con atajos: 1.5710 ms, pico 72.27 KiB, brecha mediana 34.9% y máxima 421.5% en 21 instancias. Dijkstra: 1.2094 ms, pico 45.63 KiB, brecha 0%. Tolerancia 100%, memoria disponible 16.00 KiB."
+  },
+  "invalido": {
+    "n": -5,
+    "tolerancia_pct": 10,
+    "presupuesto_kib": 256,
+    "estado": "entrada_invalida",
+    "explicacion": "n debe ser un entero positivo."
+  }
+}

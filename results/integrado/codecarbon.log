@@ -1,0 +1,344 @@
+[codecarbon INFO @ 19:49:52] offline tracker init
+[codecarbon WARNING @ 19:49:52] Multiple instances of codecarbon are allowed to run at the same time.
+[codecarbon INFO @ 19:49:52] [setup] RAM Tracking...
+[codecarbon INFO @ 19:49:52] [setup] CPU Tracking...
+[codecarbon INFO @ 19:49:52] Tracking Intel CPU via RAPL interface
+[codecarbon INFO @ 19:49:52] 	RAPL - Using 3 package domain(s) for CPU power measurement
+[codecarbon INFO @ 19:49:52] 	RAPL - Selected 1 unique RAPL domain(s) after deduplication
+[codecarbon INFO @ 19:49:52] 	RAPL - Monitoring domain 'package-0' (displayed as 'Processor Energy Delta_0(kWh)') via MSR at /sys/class/powercap/intel-rapl/subsystem/intel-rapl/intel-rapl:0/energy_uj
+[codecarbon INFO @ 19:49:52] [setup] GPU Tracking...
+[codecarbon INFO @ 19:49:52] No GPU found.
+[codecarbon INFO @ 19:49:52] The below tracking methods have been set up:
+                RAM Tracking Method: RAM power estimation model
+                CPU Tracking Method: RAPL
+                GPU Tracking Method: Unspecified
+            
+[codecarbon INFO @ 19:49:52] >>> Tracker's metadata:
+[codecarbon INFO @ 19:49:52]   Platform system: Linux-7.3.4-202.nobara.fc44.x86_64-x86_64-with-glibc2.43
+[codecarbon INFO @ 19:49:52]   Python version: 3.14.8
+[codecarbon INFO @ 19:49:52]   CodeCarbon version: 3.2.0
+[codecarbon INFO @ 19:49:52]   Available RAM : 14.921 GB
+[codecarbon INFO @ 19:49:52]   CPU count: 12 thread(s) in 1 physical CPU(s)
+[codecarbon INFO @ 19:49:52]   CPU model: AMD Ryzen 5 240 w/ Radeon 760M Graphics
+[codecarbon INFO @ 19:49:52]   GPU count: None
+[codecarbon INFO @ 19:49:52]   GPU model: None
+[codecarbon INFO @ 19:49:54] Energy consumed for RAM : 0.000006 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:49:54] Delta energy consumed for CPU with intel_rapl : 0.000004 kWh, power : 3.277462750749425 W
+[codecarbon INFO @ 19:49:54] Energy consumed for All CPU : 0.000004 kWh
+[codecarbon INFO @ 19:49:54] 0.000009 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:49:56] Energy consumed for RAM : 0.000011 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:49:56] Delta energy consumed for CPU with intel_rapl : 0.000004 kWh, power : 6.502582646117013 W
+[codecarbon INFO @ 19:49:56] Energy consumed for All CPU : 0.000007 kWh
+[codecarbon INFO @ 19:49:56] 0.000018 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:49:58] Energy consumed for RAM : 0.000017 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:49:58] Delta energy consumed for CPU with intel_rapl : 0.000003 kWh, power : 5.897849725308124 W
+[codecarbon INFO @ 19:49:58] Energy consumed for All CPU : 0.000010 kWh
+[codecarbon INFO @ 19:49:58] 0.000027 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:00] Energy consumed for RAM : 0.000022 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:00] Delta energy consumed for CPU with intel_rapl : 0.000005 kWh, power : 6.8316249287047075 W
+[codecarbon INFO @ 19:50:00] Energy consumed for All CPU : 0.000015 kWh
+[codecarbon INFO @ 19:50:00] 0.000037 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:03] Energy consumed for RAM : 0.000028 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:03] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 9.55899672157161 W
+[codecarbon INFO @ 19:50:03] Energy consumed for All CPU : 0.000021 kWh
+[codecarbon INFO @ 19:50:03] 0.000049 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:05] Energy consumed for RAM : 0.000033 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:05] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 10.9021102301915 W
+[codecarbon INFO @ 19:50:05] Energy consumed for All CPU : 0.000027 kWh
+[codecarbon INFO @ 19:50:05] 0.000060 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:07] Energy consumed for RAM : 0.000039 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:07] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.006823941911179 W
+[codecarbon INFO @ 19:50:07] Energy consumed for All CPU : 0.000033 kWh
+[codecarbon INFO @ 19:50:07] 0.000072 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:09] Energy consumed for RAM : 0.000044 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:09] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.208683873126677 W
+[codecarbon INFO @ 19:50:09] Energy consumed for All CPU : 0.000039 kWh
+[codecarbon INFO @ 19:50:09] 0.000084 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:11] Energy consumed for RAM : 0.000050 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:11] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.077734289939198 W
+[codecarbon INFO @ 19:50:11] Energy consumed for All CPU : 0.000045 kWh
+[codecarbon INFO @ 19:50:11] 0.000095 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:13] Energy consumed for RAM : 0.000056 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:13] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.20009152207849 W
+[codecarbon INFO @ 19:50:13] Energy consumed for All CPU : 0.000052 kWh
+[codecarbon INFO @ 19:50:13] 0.000107 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:15] Energy consumed for RAM : 0.000061 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:15] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.97038177112236 W
+[codecarbon INFO @ 19:50:15] Energy consumed for All CPU : 0.000059 kWh
+[codecarbon INFO @ 19:50:15] 0.000120 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:17] Energy consumed for RAM : 0.000067 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:17] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.50682764865763 W
+[codecarbon INFO @ 19:50:17] Energy consumed for All CPU : 0.000066 kWh
+[codecarbon INFO @ 19:50:17] 0.000132 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:19] Energy consumed for RAM : 0.000072 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:19] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.831391657911709 W
+[codecarbon INFO @ 19:50:19] Energy consumed for All CPU : 0.000072 kWh
+[codecarbon INFO @ 19:50:19] 0.000144 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:21] Energy consumed for RAM : 0.000078 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:21] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.191144707930107 W
+[codecarbon INFO @ 19:50:21] Energy consumed for All CPU : 0.000078 kWh
+[codecarbon INFO @ 19:50:21] 0.000156 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:23] Energy consumed for RAM : 0.000083 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:23] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.18818508504786 W
+[codecarbon INFO @ 19:50:23] Energy consumed for All CPU : 0.000084 kWh
+[codecarbon INFO @ 19:50:23] 0.000168 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:25] Energy consumed for RAM : 0.000089 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:25] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.541098433094348 W
+[codecarbon INFO @ 19:50:25] Energy consumed for All CPU : 0.000091 kWh
+[codecarbon INFO @ 19:50:25] 0.000180 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:27] Energy consumed for RAM : 0.000095 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:27] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.785621937328267 W
+[codecarbon INFO @ 19:50:27] Energy consumed for All CPU : 0.000097 kWh
+[codecarbon INFO @ 19:50:27] 0.000192 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:29] Energy consumed for RAM : 0.000100 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:29] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.15504261154352 W
+[codecarbon INFO @ 19:50:29] Energy consumed for All CPU : 0.000103 kWh
+[codecarbon INFO @ 19:50:29] 0.000204 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:31] Energy consumed for RAM : 0.000106 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:31] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.025915888758792 W
+[codecarbon INFO @ 19:50:31] Energy consumed for All CPU : 0.000110 kWh
+[codecarbon INFO @ 19:50:31] 0.000215 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:33] Energy consumed for RAM : 0.000111 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:33] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.492475586771388 W
+[codecarbon INFO @ 19:50:33] Energy consumed for All CPU : 0.000116 kWh
+[codecarbon INFO @ 19:50:33] 0.000227 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:35] Energy consumed for RAM : 0.000117 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:35] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.996574347516905 W
+[codecarbon INFO @ 19:50:35] Energy consumed for All CPU : 0.000123 kWh
+[codecarbon INFO @ 19:50:35] 0.000240 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:37] Energy consumed for RAM : 0.000122 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:37] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.663411398770617 W
+[codecarbon INFO @ 19:50:37] Energy consumed for All CPU : 0.000129 kWh
+[codecarbon INFO @ 19:50:37] 0.000251 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:39] Energy consumed for RAM : 0.000128 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:39] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.608317336010758 W
+[codecarbon INFO @ 19:50:39] Energy consumed for All CPU : 0.000136 kWh
+[codecarbon INFO @ 19:50:39] 0.000264 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:41] Energy consumed for RAM : 0.000133 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:41] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.691847475099191 W
+[codecarbon INFO @ 19:50:41] Energy consumed for All CPU : 0.000142 kWh
+[codecarbon INFO @ 19:50:41] 0.000276 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:43] Energy consumed for RAM : 0.000139 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:43] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.229587011955804 W
+[codecarbon INFO @ 19:50:43] Energy consumed for All CPU : 0.000148 kWh
+[codecarbon INFO @ 19:50:43] 0.000287 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:45] Energy consumed for RAM : 0.000145 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:45] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.535552204619488 W
+[codecarbon INFO @ 19:50:45] Energy consumed for All CPU : 0.000155 kWh
+[codecarbon INFO @ 19:50:45] 0.000300 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:47] Energy consumed for RAM : 0.000150 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:47] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.361324450562075 W
+[codecarbon INFO @ 19:50:47] Energy consumed for All CPU : 0.000162 kWh
+[codecarbon INFO @ 19:50:47] 0.000312 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:49] Energy consumed for RAM : 0.000156 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:49] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.811771096294578 W
+[codecarbon INFO @ 19:50:49] Energy consumed for All CPU : 0.000169 kWh
+[codecarbon INFO @ 19:50:49] 0.000325 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:51] Energy consumed for RAM : 0.000161 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:51] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 12.121856677852875 W
+[codecarbon INFO @ 19:50:51] Energy consumed for All CPU : 0.000176 kWh
+[codecarbon INFO @ 19:50:51] 0.000337 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:53] Energy consumed for RAM : 0.000167 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:53] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.780017376040352 W
+[codecarbon INFO @ 19:50:53] Energy consumed for All CPU : 0.000182 kWh
+[codecarbon INFO @ 19:50:53] 0.000349 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:55] Energy consumed for RAM : 0.000172 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:55] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.249666359915631 W
+[codecarbon INFO @ 19:50:55] Energy consumed for All CPU : 0.000189 kWh
+[codecarbon INFO @ 19:50:55] 0.000362 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:57] Energy consumed for RAM : 0.000178 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:57] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.60160194369367 W
+[codecarbon INFO @ 19:50:57] Energy consumed for All CPU : 0.000195 kWh
+[codecarbon INFO @ 19:50:57] 0.000373 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:50:59] Energy consumed for RAM : 0.000183 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:50:59] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.273636340762963 W
+[codecarbon INFO @ 19:50:59] Energy consumed for All CPU : 0.000202 kWh
+[codecarbon INFO @ 19:50:59] 0.000385 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:01] Energy consumed for RAM : 0.000189 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:01] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.309557072246996 W
+[codecarbon INFO @ 19:51:01] Energy consumed for All CPU : 0.000208 kWh
+[codecarbon INFO @ 19:51:01] 0.000397 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:03] Energy consumed for RAM : 0.000195 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:03] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.433101671002877 W
+[codecarbon INFO @ 19:51:03] Energy consumed for All CPU : 0.000215 kWh
+[codecarbon INFO @ 19:51:03] 0.000409 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:05] Energy consumed for RAM : 0.000200 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:05] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.402500369803848 W
+[codecarbon INFO @ 19:51:05] Energy consumed for All CPU : 0.000221 kWh
+[codecarbon INFO @ 19:51:05] 0.000421 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:07] Energy consumed for RAM : 0.000206 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:07] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.60747906095705 W
+[codecarbon INFO @ 19:51:07] Energy consumed for All CPU : 0.000228 kWh
+[codecarbon INFO @ 19:51:07] 0.000433 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:09] Energy consumed for RAM : 0.000211 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:09] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.816135395470468 W
+[codecarbon INFO @ 19:51:09] Energy consumed for All CPU : 0.000234 kWh
+[codecarbon INFO @ 19:51:09] 0.000445 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:11] Energy consumed for RAM : 0.000217 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:11] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.504248466672344 W
+[codecarbon INFO @ 19:51:11] Energy consumed for All CPU : 0.000240 kWh
+[codecarbon INFO @ 19:51:11] 0.000457 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:13] Energy consumed for RAM : 0.000222 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:13] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.784528740478457 W
+[codecarbon INFO @ 19:51:13] Energy consumed for All CPU : 0.000247 kWh
+[codecarbon INFO @ 19:51:13] 0.000469 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:15] Energy consumed for RAM : 0.000228 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:15] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.008755975869981 W
+[codecarbon INFO @ 19:51:15] Energy consumed for All CPU : 0.000254 kWh
+[codecarbon INFO @ 19:51:15] 0.000482 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:17] Energy consumed for RAM : 0.000234 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:17] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.783785018013996 W
+[codecarbon INFO @ 19:51:17] Energy consumed for All CPU : 0.000260 kWh
+[codecarbon INFO @ 19:51:17] 0.000494 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:19] Energy consumed for RAM : 0.000239 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:19] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.053538690528217 W
+[codecarbon INFO @ 19:51:19] Energy consumed for All CPU : 0.000266 kWh
+[codecarbon INFO @ 19:51:19] 0.000506 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:21] Energy consumed for RAM : 0.000245 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:21] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 10.990242686589134 W
+[codecarbon INFO @ 19:51:21] Energy consumed for All CPU : 0.000273 kWh
+[codecarbon INFO @ 19:51:21] 0.000517 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:23] Energy consumed for RAM : 0.000251 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:23] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.260307911010955 W
+[codecarbon INFO @ 19:51:23] Energy consumed for All CPU : 0.000279 kWh
+[codecarbon INFO @ 19:51:23] 0.000530 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:25] Energy consumed for RAM : 0.000256 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:25] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.220920717596552 W
+[codecarbon INFO @ 19:51:25] Energy consumed for All CPU : 0.000285 kWh
+[codecarbon INFO @ 19:51:25] 0.000541 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:27] Energy consumed for RAM : 0.000262 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:27] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 10.946985043775431 W
+[codecarbon INFO @ 19:51:27] Energy consumed for All CPU : 0.000291 kWh
+[codecarbon INFO @ 19:51:27] 0.000553 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:29] Energy consumed for RAM : 0.000267 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:29] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 10.967995167387265 W
+[codecarbon INFO @ 19:51:29] Energy consumed for All CPU : 0.000297 kWh
+[codecarbon INFO @ 19:51:29] 0.000564 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:31] Energy consumed for RAM : 0.000273 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:31] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.042338046769217 W
+[codecarbon INFO @ 19:51:31] Energy consumed for All CPU : 0.000303 kWh
+[codecarbon INFO @ 19:51:31] 0.000576 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:33] Energy consumed for RAM : 0.000278 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:33] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 10.964554460739464 W
+[codecarbon INFO @ 19:51:33] Energy consumed for All CPU : 0.000309 kWh
+[codecarbon INFO @ 19:51:33] 0.000588 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:35] Energy consumed for RAM : 0.000284 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:35] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 10.767917871039671 W
+[codecarbon INFO @ 19:51:35] Energy consumed for All CPU : 0.000316 kWh
+[codecarbon INFO @ 19:51:35] 0.000600 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:37] Energy consumed for RAM : 0.000290 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:37] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.601652104935997 W
+[codecarbon INFO @ 19:51:37] Energy consumed for All CPU : 0.000322 kWh
+[codecarbon INFO @ 19:51:37] 0.000612 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:39] Energy consumed for RAM : 0.000295 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:39] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.073202154378762 W
+[codecarbon INFO @ 19:51:39] Energy consumed for All CPU : 0.000329 kWh
+[codecarbon INFO @ 19:51:39] 0.000624 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:41] Energy consumed for RAM : 0.000301 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:41] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.677735568934533 W
+[codecarbon INFO @ 19:51:41] Energy consumed for All CPU : 0.000335 kWh
+[codecarbon INFO @ 19:51:41] 0.000636 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:43] Energy consumed for RAM : 0.000306 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:43] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.590851782547201 W
+[codecarbon INFO @ 19:51:43] Energy consumed for All CPU : 0.000342 kWh
+[codecarbon INFO @ 19:51:43] 0.000648 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:45] Energy consumed for RAM : 0.000312 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:45] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.03622786178278 W
+[codecarbon INFO @ 19:51:45] Energy consumed for All CPU : 0.000349 kWh
+[codecarbon INFO @ 19:51:45] 0.000661 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:47] Energy consumed for RAM : 0.000317 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:47] Delta energy consumed for CPU with intel_rapl : 0.000008 kWh, power : 13.044147330230011 W
+[codecarbon INFO @ 19:51:47] Energy consumed for All CPU : 0.000356 kWh
+[codecarbon INFO @ 19:51:47] 0.000674 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:49] Energy consumed for RAM : 0.000323 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:49] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 12.459676650054991 W
+[codecarbon INFO @ 19:51:49] Energy consumed for All CPU : 0.000363 kWh
+[codecarbon INFO @ 19:51:49] 0.000686 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:51] Energy consumed for RAM : 0.000329 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:51] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.125802363871337 W
+[codecarbon INFO @ 19:51:51] Energy consumed for All CPU : 0.000369 kWh
+[codecarbon INFO @ 19:51:51] 0.000697 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:53] Energy consumed for RAM : 0.000334 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:53] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.254723405387079 W
+[codecarbon INFO @ 19:51:53] Energy consumed for All CPU : 0.000375 kWh
+[codecarbon INFO @ 19:51:53] 0.000709 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:55] Energy consumed for RAM : 0.000340 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:55] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.260921276134315 W
+[codecarbon INFO @ 19:51:55] Energy consumed for All CPU : 0.000381 kWh
+[codecarbon INFO @ 19:51:55] 0.000721 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:57] Energy consumed for RAM : 0.000345 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:57] Delta energy consumed for CPU with intel_rapl : 0.000006 kWh, power : 11.374813383665838 W
+[codecarbon INFO @ 19:51:57] Energy consumed for All CPU : 0.000388 kWh
+[codecarbon INFO @ 19:51:57] 0.000733 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:51:59] Energy consumed for RAM : 0.000351 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:51:59] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 11.930069412616803 W
+[codecarbon INFO @ 19:51:59] Energy consumed for All CPU : 0.000395 kWh
+[codecarbon INFO @ 19:51:59] 0.000745 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:01] Energy consumed for RAM : 0.000356 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:01] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.447735797178492 W
+[codecarbon INFO @ 19:52:01] Energy consumed for All CPU : 0.000402 kWh
+[codecarbon INFO @ 19:52:01] 0.000758 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:03] Energy consumed for RAM : 0.000362 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:03] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.337876853805028 W
+[codecarbon INFO @ 19:52:03] Energy consumed for All CPU : 0.000408 kWh
+[codecarbon INFO @ 19:52:03] 0.000770 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:05] Energy consumed for RAM : 0.000367 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:05] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.749744731318104 W
+[codecarbon INFO @ 19:52:05] Energy consumed for All CPU : 0.000416 kWh
+[codecarbon INFO @ 19:52:05] 0.000783 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:07] Energy consumed for RAM : 0.000373 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:07] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.85948948492678 W
+[codecarbon INFO @ 19:52:07] Energy consumed for All CPU : 0.000423 kWh
+[codecarbon INFO @ 19:52:07] 0.000796 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:09] Energy consumed for RAM : 0.000379 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:09] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.249488714855111 W
+[codecarbon INFO @ 19:52:09] Energy consumed for All CPU : 0.000429 kWh
+[codecarbon INFO @ 19:52:09] 0.000808 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:11] Energy consumed for RAM : 0.000384 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:11] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.484927257896937 W
+[codecarbon INFO @ 19:52:11] Energy consumed for All CPU : 0.000437 kWh
+[codecarbon INFO @ 19:52:11] 0.000821 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:13] Energy consumed for RAM : 0.000390 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:13] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.688494998195686 W
+[codecarbon INFO @ 19:52:13] Energy consumed for All CPU : 0.000444 kWh
+[codecarbon INFO @ 19:52:13] 0.000833 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:15] Energy consumed for RAM : 0.000395 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:15] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.640561681119495 W
+[codecarbon INFO @ 19:52:15] Energy consumed for All CPU : 0.000451 kWh
+[codecarbon INFO @ 19:52:15] 0.000846 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:17] Energy consumed for RAM : 0.000401 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:17] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.968541712803741 W
+[codecarbon INFO @ 19:52:17] Energy consumed for All CPU : 0.000458 kWh
+[codecarbon INFO @ 19:52:17] 0.000859 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:19] Energy consumed for RAM : 0.000406 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:19] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.913095961256527 W
+[codecarbon INFO @ 19:52:19] Energy consumed for All CPU : 0.000465 kWh
+[codecarbon INFO @ 19:52:19] 0.000871 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:21] Energy consumed for RAM : 0.000412 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:21] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.776499673376357 W
+[codecarbon INFO @ 19:52:21] Energy consumed for All CPU : 0.000472 kWh
+[codecarbon INFO @ 19:52:21] 0.000884 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:24] Energy consumed for RAM : 0.000417 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:24] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.996792081014124 W
+[codecarbon INFO @ 19:52:24] Energy consumed for All CPU : 0.000479 kWh
+[codecarbon INFO @ 19:52:24] 0.000897 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:26] Energy consumed for RAM : 0.000423 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:26] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 13.02637787294539 W
+[codecarbon INFO @ 19:52:26] Energy consumed for All CPU : 0.000487 kWh
+[codecarbon INFO @ 19:52:26] 0.000910 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:28] Energy consumed for RAM : 0.000429 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:28] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.59957931135493 W
+[codecarbon INFO @ 19:52:28] Energy consumed for All CPU : 0.000493 kWh
+[codecarbon INFO @ 19:52:28] 0.000922 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:30] Energy consumed for RAM : 0.000434 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:30] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.242210819525134 W
+[codecarbon INFO @ 19:52:30] Energy consumed for All CPU : 0.000500 kWh
+[codecarbon INFO @ 19:52:30] 0.000934 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:32] Energy consumed for RAM : 0.000440 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:32] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.592986256939119 W
+[codecarbon INFO @ 19:52:32] Energy consumed for All CPU : 0.000507 kWh
+[codecarbon INFO @ 19:52:32] 0.000947 kWh of electricity and 0.000000 L of water were used since the beginning.
+[codecarbon INFO @ 19:52:34] Energy consumed for RAM : 0.000445 kWh. RAM Power : 10.0 W
+[codecarbon INFO @ 19:52:34] Delta energy consumed for CPU with intel_rapl : 0.000007 kWh, power : 12.719760529436435 W
+[codecarbon INFO @ 19:52:34] Energy consumed for All CPU : 0.000514 kWh
+[codecarbon INFO @ 19:52:34] 0.000960 kWh of electricity and 0.000000 L of water were used since the beginning.

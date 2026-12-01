@@ -1,0 +1,69 @@
+{
+  "modulo": "agente_basado_en_reglas",
+  "entorno": {
+    "cpu": "AMD Ryzen 5 240 w/ Radeon 760M Graphics",
+    "ram_gib": 14.921092987060547,
+    "hilos_logicos": 12,
+    "sistema": "Linux-7.3.4-202.nobara.fc44.x86_64-x86_64-with-glibc2.43",
+    "python": "3.14.8",
+    "gobernador_cpu": "powersave",
+    "conectado_a_corriente": true,
+    "fecha": "2026-11-30T23:10:36-06:00"
+  },
+  "escenarios": {
+    "normal_precision": {
+      "entrada": {
+        "n": 100,
+        "tolerancia_pct": 10,
+        "memoria_kib": 256
+      },
+      "estado": "dijkstra",
+      "explicacion": "Se recomienda Dijkstra, que garantiza el óptimo, porque la peor brecha medida de la voraz supera la tolerancia. n=100. Voraz con atajos: 0.0913 ms, pico 3.08 KiB, brecha mediana 6.6% y máxima 662.5% en 100 instancias. Dijkstra: 0.1129 ms, pico 2.31 KiB, brecha 0%. Tolerancia 10%, memoria disponible 256.00 KiB."
+    },
+    "normal_velocidad": {
+      "entrada": {
+        "n": 100,
+        "tolerancia_pct": 1000,
+        "memoria_kib": 256
+      },
+      "estado": "dijkstra",
+      "explicacion": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz solo fue 1.11 veces más rápida y se exige al menos 1.2. n=100. Voraz con atajos: 0.0913 ms, pico 3.08 KiB, brecha mediana 6.6% y máxima 662.5% en 100 instancias. Dijkstra: 0.1129 ms, pico 2.31 KiB, brecha 0%. Tolerancia 1000%, memoria disponible 256.00 KiB."
+    },
+    "limite_pequeno": {
+      "entrada": {
+        "n": 10,
+        "tolerancia_pct": 100,
+        "memoria_kib": 256
+      },
+      "estado": "dijkstra",
+      "explicacion": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz tardó 1.16 veces lo que tarda Dijkstra. n=10. Voraz con atajos: 0.0175 ms, pico 0.53 KiB, brecha mediana 0.0% y máxima 92.9% en 100 instancias. Dijkstra: 0.0144 ms, pico 0.43 KiB, brecha 0%. Tolerancia 100%, memoria disponible 256.00 KiB."
+    },
+    "limite_grande_velocidad": {
+      "entrada": {
+        "n": 2000,
+        "tolerancia_pct": 500,
+        "memoria_kib": 1024
+      },
+      "estado": "dijkstra",
+      "explicacion": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz tardó 1.07 veces lo que tarda Dijkstra. n=2000. Voraz con atajos: 1.0998 ms, pico 71.17 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 1024.00 KiB."
+    },
+    "limite_grande_memoria": {
+      "entrada": {
+        "n": 2000,
+        "tolerancia_pct": 500,
+        "memoria_kib": 32
+      },
+      "estado": "fuera_de_presupuesto",
+      "explicacion": "Ninguna estrategia medida cumple las condiciones con la memoria disponible. n=2000. Voraz con atajos: 1.0998 ms, pico 71.17 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 32.00 KiB."
+    },
+    "invalido": {
+      "entrada": {
+        "n": -5,
+        "tolerancia_pct": 10,
+        "memoria_kib": 32
+      },
+      "estado": "entrada_invalida",
+      "explicacion": "n debe ser un entero positivo."
+    }
+  }
+}

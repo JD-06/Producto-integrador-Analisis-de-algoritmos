@@ -1,0 +1,120 @@
+{
+  "estrategia": "fuerza_bruta",
+  "entorno": {
+    "cpu": "AMD Ryzen 5 240 w/ Radeon 760M Graphics",
+    "ram_gib": 14.921092987060547,
+    "hilos_logicos": 12,
+    "sistema": "Linux-7.3.4-202.nobara.fc44.x86_64-x86_64-with-glibc2.43",
+    "python": "3.14.8",
+    "gobernador_cpu": "powersave",
+    "conectado_a_corriente": true,
+    "fecha": "2026-11-30T23:10:36-06:00"
+  },
+  "ejecuciones": [
+    {
+      "archivo": "ejemplo_dijkstra.json",
+      "n": 5,
+      "m": 5,
+      "origen": 0,
+      "destino": 3,
+      "ruta": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "costo": 4,
+      "optimo_referencia": 4,
+      "es_optima": true,
+      "rutas_revisadas": 2,
+      "tiempo_mediano_us": 3.999,
+      "memoria_pico_kib": 1.129
+    },
+    {
+      "archivo": "ejemplo_grande_100nodos.json",
+      "n": 100,
+      "m": 600,
+      "origen": 0,
+      "destino": 46,
+      "estado": "omitido_por_complejidad",
+      "motivo": "Fuerza bruta O(n!) es intratable para n=100 (límite práctico n<=13)."
+    },
+    {
+      "archivo": "ejemplo_inalcanzable.json",
+      "n": 5,
+      "m": 5,
+      "origen": 0,
+      "destino": 4,
+      "ruta": [],
+      "costo": null,
+      "optimo_referencia": null,
+      "es_optima": true,
+      "rutas_revisadas": 0,
+      "tiempo_mediano_us": 2.786,
+      "memoria_pico_kib": 1.121
+    },
+    {
+      "archivo": "ejemplo_invalido.json",
+      "n": 4,
+      "m": 3,
+      "origen": 0,
+      "destino": 3,
+      "estado": "entrada_invalida",
+      "error": "El peso de 1→2 debe ser un entero positivo."
+    },
+    {
+      "archivo": "ejemplo_mediano_12nodos.json",
+      "n": 12,
+      "m": 72,
+      "origen": 0,
+      "destino": 8,
+      "ruta": [
+        0,
+        8
+      ],
+      "costo": 36,
+      "optimo_referencia": 36,
+      "es_optima": true,
+      "rutas_revisadas": 21801,
+      "tiempo_mediano_us": 17585.909,
+      "memoria_pico_kib": 2.738
+    },
+    {
+      "archivo": "ejemplo_pequeno_6nodos.json",
+      "n": 6,
+      "m": 16,
+      "origen": 0,
+      "destino": 5,
+      "ruta": [
+        0,
+        2,
+        4,
+        5
+      ],
+      "costo": 12,
+      "optimo_referencia": 12,
+      "es_optima": true,
+      "rutas_revisadas": 8,
+      "tiempo_mediano_us": 6.358,
+      "memoria_pico_kib": 1.801
+    },
+    {
+      "archivo": "ejemplo_voraz.json",
+      "n": 7,
+      "m": 9,
+      "origen": 0,
+      "destino": 6,
+      "ruta": [
+        0,
+        5,
+        6
+      ],
+      "costo": 7,
+      "optimo_referencia": 7,
+      "es_optima": true,
+      "rutas_revisadas": 4,
+      "tiempo_mediano_us": 3.621,
+      "memoria_pico_kib": 1.676
+    }
+  ]
+}

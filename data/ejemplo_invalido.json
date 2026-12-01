@@ -1,0 +1,23 @@
+{
+  "descripcion": "Caso de prueba inválido: contiene un peso negativo (-3) que debe ser rechazado con ValueError.",
+  "n": 4,
+  "aristas": [
+    [
+      0,
+      1,
+      5
+    ],
+    [
+      1,
+      2,
+      -3
+    ],
+    [
+      2,
+      3,
+      2
+    ]
+  ],
+  "origen": 0,
+  "destino": 3
+}

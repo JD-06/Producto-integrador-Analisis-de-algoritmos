@@ -1,0 +1,3 @@
+n,candidatos_total,evaluados,segundos,presupuesto_s,estado,checksum
+10,109601,109601,0.11212829999931273,1.0,completo,42478286
+12,9864101,984320,1.0001785999993444,1.0,timeout,393066422

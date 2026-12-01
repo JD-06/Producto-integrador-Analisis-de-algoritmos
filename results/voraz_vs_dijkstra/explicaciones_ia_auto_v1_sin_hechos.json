@@ -1,0 +1,146 @@
+{
+  "modo": "auto",
+  "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+  "opciones": {
+    "temperature": 0.2,
+    "seed": 42,
+    "num_predict": 400
+  },
+  "modelo": {
+    "modelo": "gemma4:e2b",
+    "disponible": true,
+    "ejecucion": "local (Ollama)",
+    "ollama": "0.40.19",
+    "familia": "gemma4",
+    "parametros": "4.6B",
+    "cuantizacion": "Q4_K_M",
+    "formato": "gguf",
+    "digest": "b37049369adfe3d2b653af0ab301a062ca5cbe96ace6aa0d3f2559ee9b563fc2",
+    "tamano_gb": 4.59,
+    "licencia": "Apache License"
+  },
+  "escenarios": {
+    "normal_precision": {
+      "entrada": {
+        "n": 100,
+        "tolerancia_pct": 10,
+        "memoria_kib": 256
+      },
+      "decision": "dijkstra",
+      "explicacion_reglas": "Se recomienda Dijkstra, que garantiza el óptimo, porque la peor brecha medida de la voraz supera la tolerancia. n=100. Voraz con atajos: 0.0913 ms, pico 3.08 KiB, brecha mediana 6.6% y máxima 662.5% en 100 instancias. Dijkstra: 0.1129 ms, pico 2.31 KiB, brecha 0%. Tolerancia 10%, memoria disponible 256.00 KiB.",
+      "explicacion_ia": "El sistema decidió usar Dijkstra con corte porque este método garantiza encontrar la ruta más eficiente, lo cual es importante dado que la brecha máxima de la ruta voraz es de 662.5%, superando la tolerancia del 10%. Aunque la ruta voraz es un poco más rápida en promedio con 0.0913 ms frente a 0.1129 ms de Dijkstra, el riesgo de una brecha tan grande hace que la solución más segura sea la que asegura la calidad de la ruta. La decisión es razonable porque prioriza la fiabilidad sobre la velocidad marginal. Segunda opinión: La brecha máxima de 662.5% es extremadamente alta y justifica la elección del algoritmo más seguro.",
+      "fuente": "ollama:gemma4:e2b",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {
+        "segundos": 1.31,
+        "tokens_generados": 152,
+        "tokens_entrada": 593
+      },
+      "verificacion_cifras": {
+        "cifras_revisadas": 5,
+        "no_verificadas": [],
+        "ok": true
+      }
+    },
+    "normal_velocidad": {
+      "entrada": {
+        "n": 100,
+        "tolerancia_pct": 1000,
+        "memoria_kib": 256
+      },
+      "decision": "dijkstra",
+      "explicacion_reglas": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz solo fue 1.11 veces más rápida y se exige al menos 1.2. n=100. Voraz con atajos: 0.0913 ms, pico 3.08 KiB, brecha mediana 6.6% y máxima 662.5% en 100 instancias. Dijkstra: 0.1129 ms, pico 2.31 KiB, brecha 0%. Tolerancia 1000%, memoria disponible 256.00 KiB.",
+      "explicacion_ia": "El sistema decidió usar Dijkstra con corte porque este método garantiza encontrar la ruta más eficiente, lo cual es importante para la calidad del reparto. Aunque la ruta voraz fue un poco más rápida con un 1.11 veces de aceleración, el sistema exige un margen de velocidad de 1.2, por lo que Dijkstra es la opción preferida. La brecha entre la ruta voraz y la óptima es del 0%, lo que significa que la ruta elegida es perfectamente la mejor. Segunda opinión: Aunque la brecha es 0%, el sistema considera que la diferencia de tiempo es suficiente para justificar la elección de Dijkstra.",
+      "fuente": "ollama:gemma4:e2b",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {
+        "segundos": 3.13,
+        "tokens_generados": 132,
+        "tokens_entrada": 607
+      },
+      "verificacion_cifras": {
+        "cifras_revisadas": 4,
+        "no_verificadas": [],
+        "ok": true
+      }
+    },
+    "limite_pequeno": {
+      "entrada": {
+        "n": 10,
+        "tolerancia_pct": 100,
+        "memoria_kib": 256
+      },
+      "decision": "dijkstra",
+      "explicacion_reglas": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz tardó 1.16 veces lo que tarda Dijkstra. n=10. Voraz con atajos: 0.0175 ms, pico 0.53 KiB, brecha mediana 0.0% y máxima 92.9% en 100 instancias. Dijkstra: 0.0144 ms, pico 0.43 KiB, brecha 0%. Tolerancia 100%, memoria disponible 256.00 KiB.",
+      "explicacion_ia": "El sistema decidió usar Dijkstra con corte porque este método garantiza encontrar la ruta más eficiente, lo cual es importante para el reparto. Aunque la ruta voraz con atajos es un poco más rápida en promedio con 0.0175 ms comparado con 0.0144 ms de Dijkstra, el módulo de reglas considera que la diferencia es pequeña y que Dijkstra ofrece una brecha del 0%. Esto significa que la ruta óptima es muy cercana a la ruta más rápida, y el sistema elige la opción que asegura la mejor calidad de ruta. Segunda opinión: La brecha máxima de 92.9% en la ruta voraz es bastante alta, lo que indica que en algunas situaciones la ruta elegida podría ser significativamente menos eficiente que la óptima.",
+      "fuente": "ollama:gemma4:e2b",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {
+        "segundos": 1.56,
+        "tokens_generados": 160,
+        "tokens_entrada": 594
+      },
+      "verificacion_cifras": {
+        "cifras_revisadas": 4,
+        "no_verificadas": [],
+        "ok": true
+      }
+    },
+    "limite_grande_velocidad": {
+      "entrada": {
+        "n": 2000,
+        "tolerancia_pct": 500,
+        "memoria_kib": 1024
+      },
+      "decision": "dijkstra",
+      "explicacion_reglas": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz tardó 1.07 veces lo que tarda Dijkstra. n=2000. Voraz con atajos: 1.0998 ms, pico 71.17 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 1024.00 KiB.",
+      "explicacion_ia": "El sistema decidió usar Dijkstra con corte porque este método garantiza encontrar la ruta más eficiente, lo cual es importante para la calidad del reparto. Aunque la ruta voraz con atajos fue un poco más rápida en promedio con 1.0998 ms comparado con 1.1373 ms de Dijkstra, la brecha máxima de 421.5% es muy alta, lo que significa que en algunas ocasiones la ruta voraz es mucho más costosa. Dijkstra asegura una brecha del 0%, lo que indica que la ruta encontrada es la mejor posible sin sacrificar la optimización. Segunda opinión: La brecha máxima de 421.5% es considerable y podría indicar que el método voraz es muy inestable en ciertas situaciones.",
+      "fuente": "ollama:gemma4:e2b",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {
+        "segundos": 2.75,
+        "tokens_generados": 159,
+        "tokens_entrada": 608
+      },
+      "verificacion_cifras": {
+        "cifras_revisadas": 5,
+        "no_verificadas": [],
+        "ok": true
+      }
+    },
+    "limite_grande_memoria": {
+      "entrada": {
+        "n": 2000,
+        "tolerancia_pct": 500,
+        "memoria_kib": 32
+      },
+      "decision": "fuera_de_presupuesto",
+      "explicacion_reglas": "Ninguna estrategia medida cumple las condiciones con la memoria disponible. n=2000. Voraz con atajos: 1.0998 ms, pico 71.17 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 32.00 KiB.",
+      "explicacion_ia": "El módulo de reglas decidió que no se implementaría ninguna estrategia porque ninguna de ellas cabía dentro de la memoria disponible de 32.00 KiB para el problema con 2000 vértices. La opción \"voraz con atajos\" tiene un tiempo mediano de 1.0998 ms y una brecha mediana de 42.3%, lo que significa que es un poco más lenta que la opción \"Dijkstra con corte\" que tiene un tiempo mediano de 1.1373 ms y una brecha de 0%. Esta decisión es razonable porque el sistema prioriza la capacidad de la memoria sobre la calidad de la ruta, ya que la memoria disponible es un límite estricto. Segunda opinión: Aunque la brecha de 42.3% en la ruta voraz es aceptable dentro de la tolerancia de 500%, el sistema se detuvo por la restricción de memoria.",
+      "fuente": "ollama:gemma4:e2b",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {
+        "segundos": 1.48,
+        "tokens_generados": 200,
+        "tokens_entrada": 594
+      },
+      "verificacion_cifras": {
+        "cifras_revisadas": 8,
+        "no_verificadas": [],
+        "ok": true
+      }
+    },
+    "invalido": {
+      "entrada": {
+        "n": -5,
+        "tolerancia_pct": 10,
+        "memoria_kib": 32
+      },
+      "decision": "entrada_invalida",
+      "explicacion_reglas": "n debe ser un entero positivo.",
+      "explicacion_ia": null,
+      "fuente": "reglas",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla."
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "normal": {
+    "estado": "candidato",
+    "explicacion": "n=100, tiempo mediano 0.0253 ms, pico máximo 2.38 KiB de 256.00 KiB disponibles y brecha máxima 0.00%."
+  },
+  "limite": {
+    "estado": "fuera_de_presupuesto_o_calidad",
+    "explicacion": "n=2000, tiempo mediano 1.6435 ms, pico máximo 45.93 KiB de 32.00 KiB disponibles y brecha máxima 0.00%."
+  },
+  "invalido": {
+    "estado": "entrada_invalida",
+    "explicacion": "n debe ser un entero positivo."
+  }
+}

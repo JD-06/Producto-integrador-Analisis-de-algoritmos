@@ -1,0 +1,23 @@
+{
+  "cpu": "AMD Ryzen 5 240 w/ Radeon 760M Graphics",
+  "ram_gib": 14.921092987060547,
+  "hilos_logicos": 12,
+  "sistema": "Linux-7.3.4-202.nobara.fc44.x86_64-x86_64-with-glibc2.43",
+  "python": "3.14.8",
+  "gobernador_cpu": "powersave",
+  "conectado_a_corriente": true,
+  "fecha": "2026-11-30T23:41:49-06:00",
+  "codecarbon": "3.2.0",
+  "pais": "MEX",
+  "modo": "machine",
+  "segundos_minimos_por_lote": 2,
+  "lotes": 2,
+  "semillas": [
+    17,
+    31,
+    47,
+    79,
+    101
+  ],
+  "normalizacion": "J/consulta = energía total en kWh × 3 600 000 / consultas."
+}

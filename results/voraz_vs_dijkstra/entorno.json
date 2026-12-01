@@ -1,0 +1,31 @@
+{
+  "cpu": "AMD Ryzen 5 240 w/ Radeon 760M Graphics",
+  "ram_gib": 14.921092987060547,
+  "hilos_logicos": 12,
+  "sistema": "Linux-7.3.4-202.nobara.fc44.x86_64-x86_64-with-glibc2.43",
+  "python": "3.14.8",
+  "gobernador_cpu": "powersave",
+  "conectado_a_corriente": true,
+  "semillas": [
+    17,
+    31,
+    47,
+    79,
+    101
+  ],
+  "semillas_calidad": [
+    1000,
+    1099
+  ],
+  "n": [
+    10,
+    12,
+    50,
+    100,
+    500,
+    1000,
+    2000
+  ],
+  "repeticiones_tiempo": 15,
+  "repeticiones_memoria": 3
+}

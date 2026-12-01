@@ -1,0 +1,134 @@
+{
+  "modo": "simulado",
+  "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+  "opciones": {
+    "temperature": 0.2,
+    "seed": 42,
+    "num_predict": 400
+  },
+  "modelo": null,
+  "escenarios": {
+    "normal_precision": {
+      "entrada": {
+        "n": 100,
+        "tolerancia_pct": 10,
+        "memoria_kib": 256
+      },
+      "decision": "dijkstra",
+      "explicacion_reglas": "Se recomienda Dijkstra, que garantiza el óptimo, porque la peor brecha medida de la voraz supera la tolerancia. n=100. Voraz con atajos: 0.0913 ms, pico 3.08 KiB, brecha mediana 6.6% y máxima 662.5% en 100 instancias. Dijkstra: 0.1129 ms, pico 2.31 KiB, brecha 0%. Tolerancia 10%, memoria disponible 256.00 KiB.",
+      "explicacion_ia": "[Respuesta simulada sin conexión] El módulo de reglas eligió Dijkstra con corte. En la comparación pareada, la voraz con atajos fue 1.11 veces más rápida que Dijkstra; para preferirla se exige al menos 1.2 veces. La ruta voraz costó en la mediana 6.6 % más que la óptima y hasta 662.5 % más en el peor caso; Dijkstra siempre entrega la ruta óptima. La peor brecha de la voraz supera la tolerancia del usuario (10 %). Memoria disponible: 256 KiB. La voraz necesita 3.08 KiB (cabe) y Dijkstra 2.31 KiB (cabe). Segunda opinión: la voraz solo convendría si fuera claramente más rápida y el usuario aceptara rutas más caras; con estos datos no hay motivo para cambiar.",
+      "fuente": "simulada",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {},
+      "verificacion_cifras": {
+        "cifras_revisadas": 8,
+        "no_verificadas": [],
+        "ok": true
+      },
+      "verificacion_coherencia": {
+        "contradicciones": [],
+        "ok": true
+      }
+    },
+    "normal_velocidad": {
+      "entrada": {
+        "n": 100,
+        "tolerancia_pct": 1000,
+        "memoria_kib": 256
+      },
+      "decision": "dijkstra",
+      "explicacion_reglas": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz solo fue 1.11 veces más rápida y se exige al menos 1.2. n=100. Voraz con atajos: 0.0913 ms, pico 3.08 KiB, brecha mediana 6.6% y máxima 662.5% en 100 instancias. Dijkstra: 0.1129 ms, pico 2.31 KiB, brecha 0%. Tolerancia 1000%, memoria disponible 256.00 KiB.",
+      "explicacion_ia": "[Respuesta simulada sin conexión] El módulo de reglas eligió Dijkstra con corte. En la comparación pareada, la voraz con atajos fue 1.11 veces más rápida que Dijkstra; para preferirla se exige al menos 1.2 veces. La ruta voraz costó en la mediana 6.6 % más que la óptima y hasta 662.5 % más en el peor caso; Dijkstra siempre entrega la ruta óptima. La peor brecha de la voraz cabe en la tolerancia del usuario (1000 %). Memoria disponible: 256 KiB. La voraz necesita 3.08 KiB (cabe) y Dijkstra 2.31 KiB (cabe). Segunda opinión: la voraz solo convendría si fuera claramente más rápida y el usuario aceptara rutas más caras; con estos datos no hay motivo para cambiar.",
+      "fuente": "simulada",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {},
+      "verificacion_cifras": {
+        "cifras_revisadas": 8,
+        "no_verificadas": [],
+        "ok": true
+      },
+      "verificacion_coherencia": {
+        "contradicciones": [],
+        "ok": true
+      }
+    },
+    "limite_pequeno": {
+      "entrada": {
+        "n": 10,
+        "tolerancia_pct": 100,
+        "memoria_kib": 256
+      },
+      "decision": "dijkstra",
+      "explicacion_reglas": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz tardó 1.16 veces lo que tarda Dijkstra. n=10. Voraz con atajos: 0.0175 ms, pico 0.53 KiB, brecha mediana 0.0% y máxima 92.9% en 100 instancias. Dijkstra: 0.0144 ms, pico 0.43 KiB, brecha 0%. Tolerancia 100%, memoria disponible 256.00 KiB.",
+      "explicacion_ia": "[Respuesta simulada sin conexión] El módulo de reglas eligió Dijkstra con corte. En la comparación pareada, la voraz con atajos fue más lenta: tardó 1.16 veces lo que tarda Dijkstra. La ruta voraz costó en la mediana 0.0 % más que la óptima y hasta 92.9 % más en el peor caso; Dijkstra siempre entrega la ruta óptima. La peor brecha de la voraz cabe en la tolerancia del usuario (100 %). Memoria disponible: 256 KiB. La voraz necesita 0.53 KiB (cabe) y Dijkstra 0.43 KiB (cabe). Segunda opinión: la voraz solo convendría si fuera claramente más rápida y el usuario aceptara rutas más caras; con estos datos no hay motivo para cambiar.",
+      "fuente": "simulada",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {},
+      "verificacion_cifras": {
+        "cifras_revisadas": 7,
+        "no_verificadas": [],
+        "ok": true
+      },
+      "verificacion_coherencia": {
+        "contradicciones": [],
+        "ok": true
+      }
+    },
+    "limite_grande_velocidad": {
+      "entrada": {
+        "n": 2000,
+        "tolerancia_pct": 500,
+        "memoria_kib": 1024
+      },
+      "decision": "dijkstra",
+      "explicacion_reglas": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz tardó 1.07 veces lo que tarda Dijkstra. n=2000. Voraz con atajos: 1.0998 ms, pico 71.17 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 1024.00 KiB.",
+      "explicacion_ia": "[Respuesta simulada sin conexión] El módulo de reglas eligió Dijkstra con corte. En la comparación pareada, la voraz con atajos fue más lenta: tardó 1.07 veces lo que tarda Dijkstra. La ruta voraz costó en la mediana 42.3 % más que la óptima y hasta 421.5 % más en el peor caso; Dijkstra siempre entrega la ruta óptima. La peor brecha de la voraz cabe en la tolerancia del usuario (500 %). Memoria disponible: 1024 KiB. La voraz necesita 71.17 KiB (cabe) y Dijkstra 45.63 KiB (cabe). Segunda opinión: la voraz solo convendría si fuera claramente más rápida y el usuario aceptara rutas más caras; con estos datos no hay motivo para cambiar.",
+      "fuente": "simulada",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {},
+      "verificacion_cifras": {
+        "cifras_revisadas": 7,
+        "no_verificadas": [],
+        "ok": true
+      },
+      "verificacion_coherencia": {
+        "contradicciones": [],
+        "ok": true
+      }
+    },
+    "limite_grande_memoria": {
+      "entrada": {
+        "n": 2000,
+        "tolerancia_pct": 500,
+        "memoria_kib": 32
+      },
+      "decision": "fuera_de_presupuesto",
+      "explicacion_reglas": "Ninguna estrategia medida cumple las condiciones con la memoria disponible. n=2000. Voraz con atajos: 1.0998 ms, pico 71.17 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 32.00 KiB.",
+      "explicacion_ia": "[Respuesta simulada sin conexión] El módulo de reglas eligió ninguna estrategia (no caben en la memoria). En la comparación pareada, la voraz con atajos fue más lenta: tardó 1.07 veces lo que tarda Dijkstra. La ruta voraz costó en la mediana 42.3 % más que la óptima y hasta 421.5 % más en el peor caso; Dijkstra siempre entrega la ruta óptima. La peor brecha de la voraz cabe en la tolerancia del usuario (500 %). Memoria disponible: 32 KiB. La voraz necesita 71.17 KiB (no cabe) y Dijkstra 45.63 KiB (no cabe). Segunda opinión: habría que ampliar la memoria disponible o dividir la red antes de elegir una estrategia.",
+      "fuente": "simulada",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla.",
+      "generacion": {},
+      "verificacion_cifras": {
+        "cifras_revisadas": 7,
+        "no_verificadas": [],
+        "ok": true
+      },
+      "verificacion_coherencia": {
+        "contradicciones": [],
+        "ok": true
+      }
+    },
+    "invalido": {
+      "entrada": {
+        "n": -5,
+        "tolerancia_pct": 10,
+        "memoria_kib": 32
+      },
+      "decision": "entrada_invalida",
+      "explicacion_reglas": "n debe ser un entero positivo.",
+      "explicacion_ia": null,
+      "fuente": "reglas",
+      "aviso": "La decisión la toma el módulo de reglas. El modelo de lenguaje solo redacta la explicación y no puede cambiarla."
+    }
+  }
+}
