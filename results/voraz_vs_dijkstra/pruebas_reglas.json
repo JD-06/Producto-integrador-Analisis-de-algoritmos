@@ -33,7 +33,7 @@
       "memoria_kib": 1024
     },
     "estado": "dijkstra",
-    "explicacion": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz tardó 1.07 veces lo que tarda Dijkstra. n=2000. Voraz con atajos: 1.0998 ms, pico 71.17 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 1024.00 KiB."
+    "explicacion": "Se recomienda Dijkstra, que garantiza el óptimo, porque la voraz tardó 1.07 veces lo que tarda Dijkstra. n=2000. Voraz con atajos: 1.0998 ms, pico 72.27 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 1024.00 KiB."
   },
   "limite_grande_memoria": {
     "entrada": {
@@ -42,7 +42,7 @@
       "memoria_kib": 32
     },
     "estado": "fuera_de_presupuesto",
-    "explicacion": "Ninguna estrategia medida cumple las condiciones con la memoria disponible. n=2000. Voraz con atajos: 1.0998 ms, pico 71.17 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 32.00 KiB."
+    "explicacion": "Ninguna estrategia medida cumple las condiciones con la memoria disponible. n=2000. Voraz con atajos: 1.0998 ms, pico 72.27 KiB, brecha mediana 42.3% y máxima 421.5% en 100 instancias. Dijkstra: 1.1373 ms, pico 45.63 KiB, brecha 0%. Tolerancia 500%, memoria disponible 32.00 KiB."
   },
   "invalido": {
     "entrada": {

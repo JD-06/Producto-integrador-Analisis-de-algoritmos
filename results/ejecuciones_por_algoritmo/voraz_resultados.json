@@ -8,7 +8,7 @@
     "python": "3.14.8",
     "gobernador_cpu": "powersave",
     "conectado_a_corriente": true,
-    "fecha": "2026-11-30T23:10:36-06:00"
+    "fecha": "2026-11-30T23:47:18-06:00"
   },
   "ejecuciones": [
     {
@@ -34,7 +34,7 @@
       "optimo_referencia": 4,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 2.22,
+      "tiempo_mediano_us": 3.252,
       "memoria_pico_kib": 0.203
     },
     {
@@ -60,7 +60,7 @@
       "optimo_referencia": 4,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 2.23,
+      "tiempo_mediano_us": 3.217,
       "memoria_pico_kib": 0.203
     },
     {
@@ -86,7 +86,7 @@
       "optimo_referencia": 4,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 4.657,
+      "tiempo_mediano_us": 6.629,
       "memoria_pico_kib": 0.375
     },
     {
@@ -113,7 +113,7 @@
       "optimo_referencia": 4,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 3.505,
+      "tiempo_mediano_us": 4.976,
       "memoria_pico_kib": 0.93
     },
     {
@@ -143,7 +143,7 @@
       "optimo_referencia": 91,
       "brecha_pct": 21.98,
       "es_optima": false,
-      "tiempo_mediano_us": 5.244,
+      "tiempo_mediano_us": 7.598,
       "memoria_pico_kib": 0.278
     },
     {
@@ -173,7 +173,7 @@
       "optimo_referencia": 91,
       "brecha_pct": 21.98,
       "es_optima": false,
-      "tiempo_mediano_us": 5.194,
+      "tiempo_mediano_us": 7.639,
       "memoria_pico_kib": 0.278
     },
     {
@@ -197,7 +197,7 @@
       "optimo_referencia": 91,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 10.002,
+      "tiempo_mediano_us": 14.997,
       "memoria_pico_kib": 1.156
     },
     {
@@ -228,7 +228,7 @@
       "optimo_referencia": 91,
       "brecha_pct": 21.98,
       "es_optima": false,
-      "tiempo_mediano_us": 8.424,
+      "tiempo_mediano_us": 10.553,
       "memoria_pico_kib": 1.711
     },
     {
@@ -249,7 +249,7 @@
       "optimo_referencia": null,
       "brecha_pct": null,
       "es_optima": true,
-      "tiempo_mediano_us": 1.878,
+      "tiempo_mediano_us": 2.365,
       "memoria_pico_kib": 0.154
     },
     {
@@ -270,7 +270,7 @@
       "optimo_referencia": null,
       "brecha_pct": null,
       "es_optima": true,
-      "tiempo_mediano_us": 2.68,
+      "tiempo_mediano_us": 2.775,
       "memoria_pico_kib": 0.154
     },
     {
@@ -291,7 +291,7 @@
       "optimo_referencia": null,
       "brecha_pct": null,
       "es_optima": true,
-      "tiempo_mediano_us": 2.221,
+      "tiempo_mediano_us": 2.808,
       "memoria_pico_kib": 0.154
     },
     {
@@ -313,7 +313,7 @@
       "optimo_referencia": null,
       "brecha_pct": null,
       "es_optima": true,
-      "tiempo_mediano_us": 3.337,
+      "tiempo_mediano_us": 4.064,
       "memoria_pico_kib": 0.898
     },
     {
@@ -346,7 +346,7 @@
       "optimo_referencia": 36,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 1.59,
+      "tiempo_mediano_us": 1.788,
       "memoria_pico_kib": 0.203
     },
     {
@@ -370,7 +370,7 @@
       "optimo_referencia": 36,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 1.596,
+      "tiempo_mediano_us": 1.804,
       "memoria_pico_kib": 0.203
     },
     {
@@ -394,7 +394,7 @@
       "optimo_referencia": 36,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 3.076,
+      "tiempo_mediano_us": 3.5,
       "memoria_pico_kib": 0.414
     },
     {
@@ -419,7 +419,7 @@
       "optimo_referencia": 36,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 1.944,
+      "tiempo_mediano_us": 2.226,
       "memoria_pico_kib": 0.664
     },
     {
@@ -440,7 +440,7 @@
       "optimo_referencia": 12,
       "brecha_pct": null,
       "es_optima": false,
-      "tiempo_mediano_us": 2.108,
+      "tiempo_mediano_us": 2.34,
       "memoria_pico_kib": 0.155
     },
     {
@@ -467,7 +467,7 @@
       "optimo_referencia": 12,
       "brecha_pct": 66.67,
       "es_optima": false,
-      "tiempo_mediano_us": 2.532,
+      "tiempo_mediano_us": 2.731,
       "memoria_pico_kib": 0.203
     },
     {
@@ -493,7 +493,7 @@
       "optimo_referencia": 12,
       "brecha_pct": 0.0,
       "es_optima": true,
-      "tiempo_mediano_us": 4.665,
+      "tiempo_mediano_us": 5.157,
       "memoria_pico_kib": 0.391
     },
     {
@@ -521,7 +521,7 @@
       "optimo_referencia": 12,
       "brecha_pct": 66.67,
       "es_optima": false,
-      "tiempo_mediano_us": 4.295,
+      "tiempo_mediano_us": 4.796,
       "memoria_pico_kib": 1.586
     },
     {
@@ -542,7 +542,7 @@
       "optimo_referencia": 7,
       "brecha_pct": null,
       "es_optima": false,
-      "tiempo_mediano_us": 1.561,
+      "tiempo_mediano_us": 1.715,
       "memoria_pico_kib": 0.156
     },
     {
@@ -569,7 +569,7 @@
       "optimo_referencia": 7,
       "brecha_pct": 42.86,
       "es_optima": false,
-      "tiempo_mediano_us": 2.26,
+      "tiempo_mediano_us": 2.476,
       "memoria_pico_kib": 0.203
     },
     {
@@ -595,7 +595,7 @@
       "optimo_referencia": 7,
       "brecha_pct": 14.29,
       "es_optima": false,
-      "tiempo_mediano_us": 4.29,
+      "tiempo_mediano_us": 4.803,
       "memoria_pico_kib": 0.398
     },
     {
@@ -623,7 +623,7 @@
       "optimo_referencia": 7,
       "brecha_pct": 42.86,
       "es_optima": false,
-      "tiempo_mediano_us": 3.734,
+      "tiempo_mediano_us": 4.199,
       "memoria_pico_kib": 1.523
     }
   ]

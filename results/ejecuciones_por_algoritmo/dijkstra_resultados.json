@@ -8,7 +8,7 @@
     "python": "3.14.8",
     "gobernador_cpu": "powersave",
     "conectado_a_corriente": true,
-    "fecha": "2026-11-30T23:10:36-06:00"
+    "fecha": "2026-11-30T23:47:18-06:00"
   },
   "ejecuciones": [
     {
@@ -34,7 +34,7 @@
       "heap_peak": 0,
       "optimo_referencia": 4,
       "es_optima": true,
-      "tiempo_mediano_us": 4.559,
+      "tiempo_mediano_us": 5.149,
       "memoria_pico_kib": 0.281
     },
     {
@@ -60,7 +60,7 @@
       "heap_peak": 2,
       "optimo_referencia": 4,
       "es_optima": true,
-      "tiempo_mediano_us": 3.946,
+      "tiempo_mediano_us": 4.53,
       "memoria_pico_kib": 0.227
     },
     {
@@ -86,7 +86,7 @@
       "heap_peak": 2,
       "optimo_referencia": 4,
       "es_optima": true,
-      "tiempo_mediano_us": 3.341,
+      "tiempo_mediano_us": 4.794,
       "memoria_pico_kib": 0.258
     },
     {
@@ -110,7 +110,7 @@
       "heap_peak": 0,
       "optimo_referencia": 91,
       "es_optima": true,
-      "tiempo_mediano_us": 198.588,
+      "tiempo_mediano_us": 292.295,
       "memoria_pico_kib": 2.398
     },
     {
@@ -134,7 +134,7 @@
       "heap_peak": 91,
       "optimo_referencia": 91,
       "es_optima": true,
-      "tiempo_mediano_us": 100.711,
+      "tiempo_mediano_us": 143.138,
       "memoria_pico_kib": 2.281
     },
     {
@@ -158,7 +158,7 @@
       "heap_peak": 62,
       "optimo_referencia": 91,
       "es_optima": true,
-      "tiempo_mediano_us": 25.364,
+      "tiempo_mediano_us": 36.85,
       "memoria_pico_kib": 2.211
     },
     {
@@ -179,7 +179,7 @@
       "heap_peak": 0,
       "optimo_referencia": null,
       "es_optima": true,
-      "tiempo_mediano_us": 3.074,
+      "tiempo_mediano_us": 3.848,
       "memoria_pico_kib": 0.344
     },
     {
@@ -200,7 +200,7 @@
       "heap_peak": 1,
       "optimo_referencia": null,
       "es_optima": true,
-      "tiempo_mediano_us": 2.312,
+      "tiempo_mediano_us": 2.805,
       "memoria_pico_kib": 0.227
     },
     {
@@ -221,7 +221,7 @@
       "heap_peak": 1,
       "optimo_referencia": null,
       "es_optima": true,
-      "tiempo_mediano_us": 2.341,
+      "tiempo_mediano_us": 2.823,
       "memoria_pico_kib": 0.227
     },
     {
@@ -254,7 +254,7 @@
       "heap_peak": 0,
       "optimo_referencia": 36,
       "es_optima": true,
-      "tiempo_mediano_us": 8.308,
+      "tiempo_mediano_us": 9.59,
       "memoria_pico_kib": 0.391
     },
     {
@@ -278,7 +278,7 @@
       "heap_peak": 10,
       "optimo_referencia": 36,
       "es_optima": true,
-      "tiempo_mediano_us": 8.436,
+      "tiempo_mediano_us": 9.565,
       "memoria_pico_kib": 0.336
     },
     {
@@ -302,7 +302,7 @@
       "heap_peak": 6,
       "optimo_referencia": 36,
       "es_optima": true,
-      "tiempo_mediano_us": 2.651,
+      "tiempo_mediano_us": 3.01,
       "memoria_pico_kib": 0.398
     },
     {
@@ -328,7 +328,7 @@
       "heap_peak": 0,
       "optimo_referencia": 12,
       "es_optima": true,
-      "tiempo_mediano_us": 3.892,
+      "tiempo_mediano_us": 4.353,
       "memoria_pico_kib": 0.297
     },
     {
@@ -354,7 +354,7 @@
       "heap_peak": 3,
       "optimo_referencia": 12,
       "es_optima": true,
-      "tiempo_mediano_us": 3.493,
+      "tiempo_mediano_us": 3.873,
       "memoria_pico_kib": 0.242
     },
     {
@@ -380,7 +380,7 @@
       "heap_peak": 3,
       "optimo_referencia": 12,
       "es_optima": true,
-      "tiempo_mediano_us": 3.339,
+      "tiempo_mediano_us": 3.697,
       "memoria_pico_kib": 0.273
     },
     {
@@ -405,7 +405,7 @@
       "heap_peak": 0,
       "optimo_referencia": 7,
       "es_optima": true,
-      "tiempo_mediano_us": 3.928,
+      "tiempo_mediano_us": 4.369,
       "memoria_pico_kib": 0.312
     },
     {
@@ -430,7 +430,7 @@
       "heap_peak": 4,
       "optimo_referencia": 7,
       "es_optima": true,
-      "tiempo_mediano_us": 3.722,
+      "tiempo_mediano_us": 4.033,
       "memoria_pico_kib": 0.258
     },
     {
@@ -455,7 +455,7 @@
       "heap_peak": 4,
       "optimo_referencia": 7,
       "es_optima": true,
-      "tiempo_mediano_us": 3.561,
+      "tiempo_mediano_us": 3.928,
       "memoria_pico_kib": 0.289
     }
   ]
